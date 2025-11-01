@@ -1,0 +1,55 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+
+.todo{
+    height:800px;
+    width:400px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    margin-left: 400px;
+}
+
+#n{
+    color:white;
+     margin-left:40px;
+}
+
+#bt{
+      background: #ff9f43;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+#add{
+    color:black;
+    border-radius: 20px;
+    padding:10px 20px;
+    font-size:16px
+}
+#new{
+    padding-left: 40px;
+    border-color: #96c93d;
+}
+
+li button{
+    margin-left: 100px;
+    margin-top: 20px;
+     background-color: #2575fc;  /* cool blue */
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
